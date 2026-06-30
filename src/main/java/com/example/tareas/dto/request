@@ -1,0 +1,47 @@
+package com.example.tareas.dto.request;
+
+import com.example.tareas.model.EstadoTarea;
+import com.example.tareas.model.PrioridadTarea;
+
+public class TareaRequest {
+
+    private String titulo;
+    private String descripcion;
+    private EstadoTarea estado;
+    private PrioridadTarea prioridad;
+
+    public TareaRequest() {
+    }
+
+    public String getTitulo() {
+        return titulo;
+    }
+
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
+    }
+
+    public String getDescripcion() {
+        return descripcion;
+    }
+
+    public void setDescripcion(String descripcion) {
+        this.descripcion = descripcion;
+    }
+
+    public EstadoTarea getEstado() {
+        return estado;
+    }
+
+    public void setEstado(EstadoTarea estado) {
+        this.estado = estado;
+    }
+
+    public PrioridadTarea getPrioridad() {
+        return prioridad;
+    }
+
+    public void setPrioridad(PrioridadTarea prioridad) {
+        this.prioridad = prioridad;
+    }
+}
